@@ -45,8 +45,7 @@ MERN Stack Developer | Java Programmer | Full-Stack Web Developer
 ## 📫 Connect with Me
 
 - GitHub: https://github.com/prapti11122
-- LinkedIn: *(Add your LinkedIn URL)*
-- Email: *(Add your Email)*
+- Email: praptichaudhary612@gmail.com
 
 ---
 
